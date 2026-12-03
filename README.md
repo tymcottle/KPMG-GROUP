@@ -52,12 +52,20 @@ The result lets WOC move budget away from underperforming channels and toward th
 - **`Part 2 - WOC Consulting Dashboard.twb`**: Tableau dashboard built on the WOC Track G marketing dataset. It compares spend, conversions and cost per conversion across channels.
 - **`Lab 2 IS 3060 Assignment Ty Cottle.twb`**: Part 1 Tableau workbook.
 - **`Lab 2_ Tableau BI Data Visualization.pdf`**: Written analysis. Key insight: Instagram ads deliver both the most conversions and the cheapest cost per conversion.
+- **`screenshots/`**: The data source (800 campaign records, 9 fields), each worksheet (Total Ad Spend vs. Revenue, Average CAC by Channel, Spend vs. Conversions) and the combined WOC Marketing Analytics dashboard.
 - *Role in the project:* the data-driven starting point that identifies WOC's channel performance gap and the need for an integrated CAC view.
+
+![WOC Marketing Analytics dashboard](milestone-01-marketing-performance-analysis/screenshots/05-woc-marketing-analytics-dashboard.png)
 
 ### Milestone 2 – Marketing Dashboard Prototype (Lab 3)
 - **`Lab 3 - Thunkable WOC Prototype (Ty Cottle).docx`** and **`Lab 3 - Thunkable WOC Prototype (Ty Hamil).pdf`**: Two Thunkable mobile app prototypes that let a WOC manager pick a marketing channel and immediately see its total spend, conversions and CAC on one results screen, without combining Excel reports by hand.
 - Live prototypes: [Ty Cottle's Thunkable project](https://x.thunkable.com/projectPage/6aafffe7cd74e70cbc81accf) · [Ty Hamil's Thunkable project](https://x.thunkable.com/copy/0843c452dfb0cd910f2c7e2fa91a67e0)
+- **`screenshots/`**: The app's design screens, component tree, the logic blocks (a channel tap stores the row ID, then the details screen pulls Spend, Conversions and CAC from the data source) and live previews. In the preview, selecting Instagram Ads shows $142,880.37 spend, 11,103 conversions and a $12.87 CAC.
 - *Role in the project:* a proof of concept for the unified dashboard. Selecting Email Newsletter shows its ~$3.22 CAC compared with ~$56 for Search and Radio.
+
+| Home screen | Channel results |
+|---|---|
+| ![Thunkable home screen](milestone-02-marketing-dashboard-prototype/screenshots/06-preview-home-screen.png) | ![Instagram Ads results](milestone-02-marketing-dashboard-prototype/screenshots/07-preview-instagram-ads-results.png) |
 
 ### Milestone 3 – Cloud & Marketing Technology Evaluation (Lab 5)
 - **`Lab 5 - Google Cloud Compute Engine.docx`**: Configuring a Google Cloud VM and recommending a configuration based on cost, performance and scalability.
